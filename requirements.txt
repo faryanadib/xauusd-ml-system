@@ -1,0 +1,35 @@
+# XAUUSD ML Prediction System - Dependencies
+# Install: pip install -r requirements.txt
+
+# Core ML
+lightgbm==4.3.0
+scikit-learn==1.4.2
+numpy==1.26.4
+pandas==2.2.1
+
+# Hyperparameter tuning
+optuna==3.6.1
+
+# Feature analysis
+shap==0.45.1
+
+# API server
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# Data handling
+pyarrow==16.0.0
+tqdm==4.66.4
+
+# Statistical tests
+scipy==1.13.0
+
+# Plotting
+matplotlib==3.8.5
+
+# Technical analysis (optional, features.py has fallbacks)
+pandas-ta==0.3.14b1
+
+# Document parsing (for development only)
+python-docx==1.1.0

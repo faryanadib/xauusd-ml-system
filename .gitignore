@@ -1,0 +1,65 @@
+# =============================================================================
+# XAUUSD ML System — .gitignore
+# =============================================================================
+
+# ── Large data files (NOT uploaded to git) ──────────────────────────────────
+data/XAUUSD_1m.csv
+data/features.csv
+data/features.parquet
+data/labels.parquet
+data/checkpoints/
+
+# ── Trained model binaries ───────────────────────────────────────────────────
+models/*.lgb
+models/*.pkl
+models/*.txt
+
+# Keep: best_params.json and feature lists
+!models/best_params.json
+!models/features_*.json
+!models/selected_features.json
+
+# ── Logs & reports (auto-generated) ──────────────────────────────────────────
+logs/*.csv
+logs/*.log
+logs/train.log
+reports/*.csv
+
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Optuna DB ─────────────────────────────────────────────────────────────────
+*.db
+optuna_study.pkl
+
+# ── Temp / misc ───────────────────────────────────────────────────────────────
+*.tmp
+*.bak
+.abacus.donotdelete
